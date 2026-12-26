@@ -1,0 +1,11 @@
+{
+  "name": "siginjal-account-setup",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "provision": "node scripts/provision-rosa-patient.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.0"
+  }
+}
